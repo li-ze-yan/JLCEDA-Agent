@@ -1,0 +1,81 @@
+# 只在本机保存的参考资料
+/references/
+
+# 系统文件（.DS_Store、DS.store 等，匹配任意层级和大小写）
+.[Dd][Ss][._][Ss][Tt][Oo][Rr][Ee]
+[Dd][Ss][._][Ss][Tt][Oo][Rr][Ee]
+._*
+.AppleDouble/
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+__MACOSX/
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# 压缩包（*.zip、*.7z 等，兼容大小写混用）
+*.[zZ][iI][pP]
+*.7[zZ]
+*.[rR][aA][rR]
+*.[tT][aA][rR]
+*.[gG][zZ]
+*.[tT][gG][zZ]
+*.[bB][zZ]2
+*.[tT][bB][zZ]2
+*.[xX][zZ]
+*.[tT][xX][zZ]
+*.[zZ][sS][tT]
+
+# 依赖、构建产物与缓存
+node_modules/
+.npm/
+.pnpm-store/
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.eslintcache
+.vite/
+dist/
+build/
+coverage/
+
+# 日志、临时文件与自动备份
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
+*~
+*.part
+*.crdownload
+*.blend[0-9]*
+*.FCStd[0-9]*
+
+# 本地环境与私钥，保留可共享的配置模板
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+
+# 编辑器私有文件，保留团队共享设置
+.idea/
+*.iml
+.history/
+**/.vscode/sftp.json
+
+# 个人客户端配置、调试会话和未脱敏的资料
+.claude/settings.local.json
+.codex/config.local.toml
+/local/
